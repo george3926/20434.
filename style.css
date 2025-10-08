@@ -1,0 +1,54 @@
+body {
+  margin: 0;
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  position: relative;
+}
+
+canvas {
+  background-color: #000;
+}
+
+.health-bar-container {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.player-health-bar, .enemy-health-bar {
+  height: 30px;
+  width: 45%;
+  border: 2px solid #fff;
+  background-color: #888;
+}
+
+#player-health, #enemy-health {
+  height: 100%;
+  width: 100%;
+  background-color: #0f0;
+}
+
+#timer {
+  font-size: 24px;
+  color: #fff;
+}
+
+#game-over-message {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  color: #fff;
+  text-align: center;
+}
